@@ -1,0 +1,28 @@
+# Rust / Anchor
+target/
+.anchor/
+
+# Node
+node_modules/
+client/node_modules/
+
+# Circuit build artifacts
+circuits/build/
+circuits/*.r1cs
+circuits/*.wasm
+circuits/*.zkey
+circuits/*.ptau
+circuits/*.json
+!circuits/kyc_proof.circom
+!circuits/package.json
+
+# Solana
+test-ledger/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

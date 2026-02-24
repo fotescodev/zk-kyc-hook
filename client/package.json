@@ -1,0 +1,20 @@
+{
+  "name": "zk-kyc-client",
+  "version": "0.1.0",
+  "description": "TypeScript client for ZK-KYC transfer hook demo",
+  "scripts": {
+    "demo": "npx ts-node src/client.ts",
+    "prove": "npx ts-node src/prover.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.30.0",
+    "@solana/web3.js": "^1.95.0",
+    "@solana/spl-token": "^0.4.0",
+    "snarkjs": "^0.7.4",
+    "circomlibjs": "^0.1.7"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}

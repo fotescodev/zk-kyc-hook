@@ -1,0 +1,26 @@
+{
+  "name": "zk-kyc-hook",
+  "version": "0.1.0",
+  "description": "ZK-KYC credential verification with Solana Token-2022 transfer hooks",
+  "scripts": {
+    "test": "npx ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts",
+    "setup-circuit": "bash scripts/setup-circuit.sh",
+    "demo": "npx ts-node client/src/client.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.30.0",
+    "@solana/web3.js": "^1.95.0",
+    "@solana/spl-token": "^0.4.0",
+    "snarkjs": "^0.7.4",
+    "circomlibjs": "^0.1.7"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.0",
+    "@types/mocha": "^10.0.0",
+    "chai": "^4.3.0",
+    "mocha": "^10.0.0",
+    "ts-mocha": "^10.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
